@@ -74,7 +74,7 @@ Làm trong vòng **3 ngày** sau buổi chia sẻ.
    Cột **Tư liệu** là link tương đối tới thư mục buổi (bắt đầu bằng `sessions/`, không phải link đầy đủ `https://...`).
 4. **Mở Pull Request** vào branch `main`. Trước khi bấm tạo, tự rà từng mục trong checklist của PR (checklist tự hiện ra trong ô mô tả) và đánh dấu `[x]`. Trưởng mảng sẽ **tự động** được gán review, bạn không cần tag ai.
 5. **Nếu được yêu cầu sửa:** sửa tiếp trên **chính branch đó**. PR sẽ tự cập nhật. **Không** mở PR mới.
-6. **Trưởng mảng approve và merge.** Sau khi PR được merge, bạn mở [Google Sheet lịch tech-sharing](https://docs.google.com/spreadsheets/d/1cupoNGoKXo532H5ahhQMm2707hlcfkiiYKKATnFzyUw/edit?usp=sharing) và dán link thư mục buổi vào cột **"Link tư liệu"**. Link có dạng:
+6. **Trưởng mảng approve và merge.** Sau khi PR được merge, bạn mở [Google Sheet lịch tech-sharing](https://docs.google.com/spreadsheets/d/1cupoNGoKXo532H5ahhQMm2707hlcfkiiYKKATnFzyUw/edit?usp=sharing) và dán link thư mục buổi vào cột **"Link (GitHub)"**. Link có dạng:
 
    ```
    https://github.com/HUST-GDSC/tech-sharing-data-ai/tree/main/sessions/2026-12-08_sklearn-pipeline
@@ -176,7 +176,7 @@ Mọi commit mới trên branch sẽ tự xuất hiện trong PR đang mở. **K
 
 ### Bước 7: Sau khi merge
 
-Dán link thư mục buổi vào cột **"Link tư liệu"** trên [Google Sheet](https://docs.google.com/spreadsheets/d/1cupoNGoKXo532H5ahhQMm2707hlcfkiiYKKATnFzyUw/edit?usp=sharing) (xem [mục 3](#3-quy-trình-đóng-góp), bước 6). Branch của bạn sẽ được tự động xoá sau khi merge, đó là bình thường.
+Dán link thư mục buổi vào cột **"Link (GitHub)"** trên [Google Sheet](https://docs.google.com/spreadsheets/d/1cupoNGoKXo532H5ahhQMm2707hlcfkiiYKKATnFzyUw/edit?usp=sharing) (xem [mục 3](#3-quy-trình-đóng-góp), bước 6). Branch của bạn sẽ được tự động xoá sau khi merge, đó là bình thường.
 
 ## 7. Luật dung lượng
 
@@ -195,6 +195,6 @@ Repo **không** chặn file bằng `.gitignore`. Thay vào đó, PR có file kh�
 
 - API key, token, mật khẩu (kể cả nằm trong code hay trong output của notebook);
 - file `.env` hoặc file cấu hình chứa thông tin bí mật;
-- thông tin cá nhân: số điện thoại, email cá nhân, MSSV, CCCD... của bạn hay của người khác, kể cả khi nằm trong dataset mẫu hay ảnh chụp màn hình.
+- thông tin cá nhân: số điện thoại, MSSV, CCCD... của bạn hay của người khác, kể cả khi nằm trong dataset mẫu hay ảnh chụp màn hình.
 
 Trong notebook, đọc key từ biến môi trường hoặc dùng **Secrets** của Colab, đừng gõ thẳng key vào code. Nếu lỡ commit key, hãy **thu hồi (revoke) key đó ngay** ở trang của nhà cung cấp rồi báo trưởng mảng. Chỉ xoá file thôi là chưa đủ, vì key đã lộ ra ngoài.
