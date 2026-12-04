@@ -24,6 +24,7 @@ Mỗi buổi thêm 1 dòng, sắp theo ngày tăng dần (buổi mới ở dư�
 |------|--------|---------|---------|
 | 2026-10-13 | Intro to AI & Basic Tools | Hoàng Minh Đức | [xem](sessions/2026-10-13_intro-ai-basic-tools) |
 | 2026-10-19 | Data & Machine Learning | Nguyễn Xuân Minh Đức | [xem](sessions/2026-10-19_data-machine-learning) |
+| 2026-10-26 | Project Management & Teamwork | Nguyễn Công Hùng, Ninh Minh Hiếu | [xem](sessions/2026-10-26_project-management-teamwork) |
 
 ## Giấy phép
 
