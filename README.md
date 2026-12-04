@@ -22,6 +22,7 @@ Mỗi buổi thêm 1 dòng, sắp theo ngày tăng dần (buổi mới ở dư�
 
 | Ngày | Chủ đề | Speaker | Tư liệu |
 |------|--------|---------|---------|
+| 2026-10-13 | Intro to AI & Basic Tools | Hoàng Minh Đức | [xem](sessions/2026-10-13_intro-ai-basic-tools) |
 
 ## Giấy phép
 
