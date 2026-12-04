@@ -1,0 +1,28 @@
+# Tech-sharing Data & AI
+
+Kho lưu tư liệu các buổi tech-sharing hàng tuần của mảng **Data & AI**, CLB GDG on Campus HUST.
+
+- Mỗi tuần có 1 buổi, tổ chức **online**, dài **tối đa 60 phút**.
+- Người trình bày là thành viên của mảng, **tự đăng ký** chủ đề.
+- Repo này chỉ lưu tư liệu (slide, notebook, link) của các buổi **đã diễn ra**.
+
+## Lịch và đăng ký trình bày
+
+Lịch các buổi và form đăng ký nằm trên Google Sheet, không nằm trong repo:
+
+👉 [Lịch & đăng ký tech-sharing](https://docs.google.com/spreadsheets/d/1cupoNGoKXo532H5ahhQMm2707hlcfkiiYKKATnFzyUw/edit?usp=sharing)
+
+## Đóng góp tư liệu
+
+Bạn vừa trình bày xong? Xem [CONTRIBUTING.md](CONTRIBUTING.md) để biết cách đưa tư liệu buổi của mình lên repo. Có hướng dẫn làm hoàn toàn trên web GitHub, không cần dùng git.
+
+## Mục lục các buổi
+
+Mỗi buổi thêm 1 dòng, sắp theo ngày tăng dần (buổi mới ở dưới cùng).
+
+| Ngày | Chủ đề | Speaker | Tư liệu |
+|------|--------|---------|---------|
+
+## Giấy phép
+
+Nội dung trong repo được phát hành theo giấy phép [MIT](LICENSE).

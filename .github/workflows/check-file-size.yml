@@ -1,0 +1,45 @@
+# Báo sớm cho reviewer nếu PR có file lớn hơn 20 MB.
+# Workflow này KHÔNG phải check bắt buộc, chỉ để nhắc.
+name: Kiểm tra dung lượng file
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check-file-size:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Tìm file lớn hơn 20 MB
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          LIMIT=$((20 * 1024 * 1024))
+          found=0
+          # Chỉ xét file được thêm/sửa trong PR và còn tồn tại ở trạng thái cuối.
+          while IFS= read -r -d '' file; do
+            [ -f "$file" ] || continue
+            size=$(stat -c %s "$file")
+            if [ "$size" -gt "$LIMIT" ]; then
+              mb=$(awk -v s="$size" 'BEGIN { printf "%.1f", s / 1024 / 1024 }')
+              echo "::error file=$file::File '$file' nặng $mb MB, vượt giới hạn 20 MB."
+              found=1
+            fi
+          done < <(git diff -z --name-only --diff-filter=AMR "$BASE_SHA" "$HEAD_SHA")
+
+          if [ "$found" -eq 1 ]; then
+            echo ""
+            echo "Có file vượt quá 20 MB."
+            echo "Hãy xoá file đó khỏi PR (commit tiếp trên cùng branch), upload lên Drive của mảng"
+            echo "https://drive.google.com/drive/folders/1AANe99E8UFDDh19ardhEB_Vt4hlqd_E7"
+            echo "rồi dán link vào README của buổi."
+            exit 1
+          fi
+          echo "Không có file nào vượt quá 20 MB."
